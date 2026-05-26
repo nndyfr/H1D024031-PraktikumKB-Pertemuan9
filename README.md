@@ -1,6 +1,4 @@
-# H1D024031-PraktikumKB-Pertemuan9
-
-Repositori ini berisi implementasi **Algoritma Genetika** untuk menyelesaikan **Knapsack Problem** pada Praktikum Kecerdasan Buatan Pertemuan 9.
+# Algoritma Genetika - Knapsack Problem
 
 ## Identitas
 - **Nama:** Nindya Alif Romland
@@ -71,7 +69,7 @@ Algoritma Genetika (AG) adalah metode pencarian dan optimasi berbasis populasi y
 
 1. Clone repositori ini
 ```bash
-git clone https://github.com/NindyaAlifRomland/H1D024031-PraktikumKB-Pertemuan9.git
+git clone https://github.com/nndyfr/H1D024031-PraktikumKB-Pertemuan9.git
 ```
 
 2. Install library yang dibutuhkan
